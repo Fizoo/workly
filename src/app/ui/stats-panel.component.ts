@@ -26,7 +26,7 @@ import { NumComponent } from './num.component';
           <tbody>
             @for (r of table().rows; track r.person.id) {
               <tr [style.--p]="r.person.color">
-                <th scope="row" class="who"><app-avatar [person]="r.person" [size]="26" /><span class="nm">{{ r.person.name }}</span></th>
+                <th scope="row" class="who"><app-avatar [person]="r.person" [size]="24" /><span class="nm">{{ r.person.name }}</span></th>
                 @for (k of keys; track k) {
                   <td [class.tot]="k === 'month'">
                     <b><app-num [value]="r[k].earnings" [money]="true" [compact]="true" /></b>
@@ -52,16 +52,16 @@ import { NumComponent } from './num.component';
     </section>
   `,
   styles: `
-    .stats { padding: 10px 10px 8px; display: flex; flex-direction: column; gap: 6px; }
+    .stats { padding: 8px 8px 6px; display: flex; flex-direction: column; gap: 4px; }
     .cap { display: none; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; padding: 2px 4px; }
     .scroll { max-height: 32dvh; overflow: auto; }
-    table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 4px; }
-    th, td { padding: 5px 4px; text-align: center; vertical-align: middle; }
+    table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 3px; }
+    th, td { padding: 3px 4px; text-align: center; vertical-align: middle; }
     thead th { position: sticky; top: 0; z-index: 1; color: var(--text-dim); font-size: 0.78rem; font-weight: 700; padding-bottom: 2px; background: rgba(18, 10, 44, 0.55); }
     thead th.tot { color: var(--green); }
     .who { width: 34%; text-align: left; }
     thead .who { padding-left: 6px; }
-    tbody th.who { display: table-cell; padding-left: 6px; font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
+    tbody th.who { display: table-cell; padding-left: 6px; font-weight: 700; font-size: 0.86rem; white-space: nowrap; }
     tbody th.who app-avatar { margin-right: 6px; vertical-align: middle; }
     .nm { display: inline-block; max-width: calc(100% - 34px); overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
     tbody th, tbody td {
@@ -70,10 +70,10 @@ import { NumComponent } from './num.component';
     }
     tbody th { border-left: 1px solid color-mix(in srgb, var(--p) 34%, transparent); border-radius: var(--r-sm) 0 0 var(--r-sm); }
     tbody td:last-child { border-right: 1px solid color-mix(in srgb, var(--p) 34%, transparent); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
-    td b { display: block; font-size: 0.95rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    td small { display: block; color: var(--text-mute); font-size: 0.68rem; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+    td b { display: block; font-size: 0.9rem; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td small { display: block; color: var(--text-mute); font-size: 0.62rem; font-weight: 600; line-height: 1.15; white-space: nowrap; }
     td.tot b { color: var(--green); text-shadow: 0 0 10px rgba(74, 222, 128, 0.3); }
-    tfoot th, tfoot td { border-top: 1px solid var(--glass-line); padding-top: 6px; position: sticky; bottom: 0; background: rgba(18, 10, 44, 0.55); }
+    tfoot th, tfoot td { border-top: 1px solid var(--glass-line); padding-top: 4px; position: sticky; bottom: 0; background: rgba(18, 10, 44, 0.55); }
     tfoot th.who { font-size: 0.9rem; font-weight: 800; padding-left: 6px; }
     tfoot td b { font-size: 1rem; }
     @media (min-width: 1000px) {

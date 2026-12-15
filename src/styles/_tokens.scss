@@ -90,8 +90,8 @@
   // Розміри календаря
   --pill-h: 20px;
   // Вільні зони під малюнок: угорі (де лого й келих) і внизу (де кіт). Налаштовуй тут.
-  --head-h: clamp(64px, 9dvh, 120px);
-  --foot-h: clamp(70px, 10dvh, 130px);
+  --head-h: clamp(52px, 7dvh, 110px);
+  --foot-h: clamp(44px, 6dvh, 110px);
   --tap: 44px;
 
   @media (min-width: 900px) and (orientation: landscape) {
