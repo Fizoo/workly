@@ -29,5 +29,5 @@ import { IconComponent } from './icon.component';
 })
 export class MonthNavComponent {
   readonly store = inject(ScheduleStore);
-  readonly monthName = computed(() => MONTHS[this.store.month()]);
+  readonly monthName = computed(() => MONTHS[ this.store.month() ]);
 }
