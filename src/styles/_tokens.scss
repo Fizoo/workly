@@ -1,0 +1,100 @@
+// Усі кольори, тіні, градієнти, радіуси та тривалості: тільки тут.
+:root {
+  // Фон
+  --bg-0: #05030d;
+  --bg-1: #0b0720;
+  --bg-2: #160b36;
+  --surface-solid: #120a2c;
+
+  // Неонова палітра
+  --purple: #a855f7;
+  --purple-deep: #6d28d9;
+  --magenta: #ff2bd6;
+  --cyan: #22d3ee;
+  --blue: #3b82f6;
+  --green: #4ade80;
+  --gold: #fbbf24;
+  --danger: #fb7185;
+
+  // Текст
+  --text: #f6f2ff;
+  --text-dim: #c0b4ec;
+  --text-mute: #8f83bf;
+  --on-neon: #0a0716;
+
+  // Скло
+  --glass-bg: rgba(26, 15, 60, 0.36);
+  --glass-bg-strong: rgba(34, 20, 78, 0.5);
+  --glass-line: rgba(168, 85, 247, 0.28);
+  --cell-bg: rgba(10, 5, 28, 0.34);
+  --glass-hi: rgba(255, 255, 255, 0.07);
+  --blur: 18px;
+
+  // Фон: одна повноекранна картинка (public/art/bg.jpeg для телефона, bg-wide.jpeg для широких екранів)
+  // Адреси підставляє app.ts із ART (app.config.ts), тому тут шляхів немає
+  --art-bg: var(--art-bg-url, none);
+  --art-bg-wide: none;
+  --art-bg-overlay: linear-gradient(180deg, rgba(5, 3, 13, 0) 0%, rgba(5, 3, 13, 0) 9%, rgba(5, 3, 13, 0.3) 22%, rgba(5, 3, 13, 0.3) 78%, rgba(5, 3, 13, 0) 90%, rgba(5, 3, 13, 0) 100%);
+
+  // Градієнти
+  --grad-border: linear-gradient(135deg, var(--purple), var(--blue) 55%, var(--cyan));
+  --grad-primary: linear-gradient(135deg, #b25cff 0%, var(--purple-deep) 55%, #4f46e5 100%);
+  --grad-primary-hover: linear-gradient(135deg, #c07aff 0%, #7c3aed 55%, #5b5df0 100%);
+  --grad-title-accent: linear-gradient(90deg, #c084fc, #818cf8);
+  --grad-page:
+    radial-gradient(900px 520px at 85% -10%, rgba(168, 85, 247, 0.28), transparent 60%),
+    radial-gradient(700px 480px at -10% 30%, rgba(59, 130, 246, 0.16), transparent 60%),
+    radial-gradient(800px 600px at 50% 120%, rgba(255, 43, 214, 0.16), transparent 60%),
+    linear-gradient(180deg, var(--bg-1), var(--bg-0) 60%);
+
+  // Об'ємність: підсвічений край, внутрішні світлі/темні тіні, глянець
+  --rim-glow: 0 0 0 1px rgba(168, 85, 247, 0.3), 0 0 26px rgba(124, 58, 237, 0.32), 0 0 70px rgba(59, 130, 246, 0.1);
+  --inset-hi: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --inset-lo: inset 0 -10px 18px rgba(0, 0, 0, 0.3);
+  --gloss: radial-gradient(120% 70% at 15% 0%, rgba(255, 255, 255, 0.11), transparent 60%);
+  --grad-btn: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.05) 42%, rgba(0, 0, 0, 0.24) 100%);
+  --grad-btn-active: linear-gradient(180deg, #d08bff 0%, #9b4df5 40%, #5b21b6 100%);
+
+  // Тіні та світіння (помірні, щоб текст лишався читабельним)
+  --shadow-glass: 0 14px 40px rgba(0, 0, 0, 0.55), inset 0 1px 0 var(--glass-hi);
+  --shadow-pop: 0 24px 70px rgba(0, 0, 0, 0.7);
+  --glow-purple: 0 0 18px rgba(168, 85, 247, 0.4);
+  --glow-cyan: 0 0 16px rgba(34, 211, 238, 0.35);
+  --glow-soft: 0 0 12px color-mix(in srgb, var(--p, var(--purple)) 38%, transparent);
+
+  // Радіуси
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-pill: 999px;
+
+  // Відступи
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  // Анімації
+  --t-fast: 150ms;
+  --t-base: 250ms;
+  --t-slow: 400ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  // Типографіка
+  --font: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-script: 'Marck Script', 'Brush Script MT', cursive;
+
+  // Розміри календаря
+  --pill-h: 20px;
+  // Вільні зони під малюнок: угорі (де лого й келих) і внизу (де кіт). Налаштовуй тут.
+  --head-h: clamp(64px, 9dvh, 120px);
+  --foot-h: clamp(70px, 10dvh, 130px);
+  --tap: 44px;
+
+  @media (min-width: 900px) and (orientation: landscape) {
+    --art-bg-wide: var(--art-bg-wide-url, none);
+  }
+}
